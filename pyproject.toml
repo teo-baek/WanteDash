@@ -1,0 +1,21 @@
+[project]
+name = "wantedash"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "discord>=2.3.2",
+    "discord-ui>=5.1.6",
+    "langchain-chroma>=1.0.0",
+    "langchain-community>=0.4.1",
+    "langchain-openai>=1.0.1",
+    "langchain-tavily>=0.2.12",
+    "langchain-text-splitters>=1.0.0",
+    "langgraph>=1.0.2",
+    "langgraph-checkpoint-sqlite>=3.0.0",
+    "pandas>=2.3.3",
+    "plotly>=6.3.1",
+    "pymupdf>=1.26.5",
+    "streamlit>=1.51.0",
+]
